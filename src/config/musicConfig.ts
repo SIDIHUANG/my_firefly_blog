@@ -48,9 +48,9 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 	local: {
 		playlist: [
 			{
-				name: "今天拼了",
+				name: "Ad astra",
 				artist: "罗大佑",
-				url: "/assets/music/使一颗心免于哀伤-哼唱.mp3",
+				url: "/public/assets/music/1.Ad astra (online-audio-converter.com).mp3",
 				cover: "/assets/music/cover/cover.jpg",
 				lrc: "",
 			},

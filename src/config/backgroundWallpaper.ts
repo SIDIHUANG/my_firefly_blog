@@ -37,7 +37,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 	 */
 	src: {
 		// 桌面背景图片（支持单张或多张随机）
-		 desktop: "/assets/images/aaaa.png",
+		 desktop: "/assets/images/pujing.png",
 		//desktop: [
 		//	"assets/images/DesktopWallpaper/d1.avif",
 		//	"assets/images/DesktopWallpaper/d2.avif",
@@ -47,7 +47,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		//	"assets/images/DesktopWallpaper/d6.avif",
 		//],
 		// 移动背景图片（支持单张或多张随机）
-		 mobile: "/assets/images/aaaa.png",
+		 mobile: "/assets/images/pujing.png",
 		//mobile: [
 		//	"assets/images/MobileWallpaper/m1.avif",
 		//	"assets/images/MobileWallpaper/m2.avif",
